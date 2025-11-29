@@ -7,7 +7,7 @@
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
 #AESD_CHARDRIVER_VERSION = '#COMMIT VERSION NUMBER'
-AESD_CHARDRIVER_VERSION = 3cba4e058188ff43086b4d620b53ba2cf3ff670d
+AESD_CHARDRIVER_VERSION = 139f3f540af1f178bb27e130acd50a831f323467
 
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
@@ -19,7 +19,6 @@ AESD_CHARDRIVER_GIT_SUBMODULES = YES
 
 AESD_CHARDRIVER_LICENCE = GPL-2.0
 AESD_CHARDRIVER_DEPENDENCIES = linux
-
 
 AESD_CHARDRIVER_MODULE_SUBDIRS = aesd-char-driver
 

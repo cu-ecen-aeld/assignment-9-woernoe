@@ -8,7 +8,7 @@
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
 #AESD_ASSIGNMENTS_VERSION = '#COMMIT VERSION NUMBER'
 #AESD_ASSIGNMENTS_VERSION = 6fd4618de1eae720dc10cdce3e4215858bf4d465
-AESD_ASSIGNMENTS_VERSION = 7372a3c4f382af34dfdf13bce78d3c954aa4c658
+AESD_ASSIGNMENTS_VERSION = 139f3f540af1f178bb27e130acd50a831f323467
 
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
