@@ -7,7 +7,7 @@
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
 #AESD_CHARDRIVER_VERSION = '#COMMIT VERSION NUMBER'
-AESD_CHARDRIVER_VERSION = 139f3f540af1f178bb27e130acd50a831f323467
+AESD_CHARDRIVER_VERSION = 897af8213ccced167530f266a6b312e32d4d970c
 
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
